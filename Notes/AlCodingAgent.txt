@@ -2,14 +2,14 @@ Steps
 
 Explore -> plan -> code -> Commit
 
-Always provide more descriptive and clear prompt
+Always provide more descriptive and clear prompt.
 
 Manage your context. keep it clear to reduce tokens
 
 Create .md files to help agents (md files can be agents.md/skills.md etc)
 	This md file should have architecture details and business logic
 	Use @filename for files.
-	Write a lean .md agent actually follows, package repeated procedures as skills, pick the right permission mode for each job, 	and enforce non-negotiable rules with hooks.
+	Write a lean .md agent actually follows, package repeated procedures as skills, pick the right permission mode for each job, and enforce non-negotiable rules with hooks.
 
 Tools and topics
 	Context window
