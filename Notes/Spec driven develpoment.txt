@@ -8,5 +8,7 @@ mission.md -> overall overview of the project
 TechStack.md -> technical features of the repo
 RoadMap.md
 	-> Roadmap is breakdown of the project into each phase, each story is JIRA attached to a epic.
-	-> roadmap phase can changed when the feature are developed phase by phase.
-	-> each phase is new branch and new change list. Ask agent to add changelog for each phase
+	-> Roadmap may change as you develop
+	-> each phase is new branch and new change list. Ask agent to add changelog for each phase.
+
+Constitution will change when the feature are developed phase by phase/product changes.
